@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from src.neural_pipeline import save_table
+from src.corpus import save_table
 from src.neural_core import SEED
 
 

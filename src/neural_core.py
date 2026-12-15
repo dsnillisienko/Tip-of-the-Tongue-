@@ -73,20 +73,6 @@ def rerank_prefix(order, logits, depth):
     return np.r_[order[:n][np.argsort(-np.asarray(logits[:n]), kind="stable")], order[n:]]
 
 
-def select_primary(rows, state):
-    from .judgments import select_test
-
-    if state is None:
-        raise ValueError(
-            "Для CP2 добавь decisions.json или собери ноутбук через tools/kaggle_ready.py"
-        )
-    try:
-        result = select_test(state, rows, 30)
-    except ValueError:
-        result = select_test(state, rows, 20)
-    return result
-
-
 def zscore(x):
     return (x - x.mean()) / max(x.std(), 1e-9)
 

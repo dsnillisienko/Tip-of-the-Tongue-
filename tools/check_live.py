@@ -1,19 +1,42 @@
+import csv
+import random
 import sys
 from pathlib import Path
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from compare_scenes import load
-from diagnose_search import make_sets
-from src.corpus import ROOT, RESULTS
-from src.neural_pipeline import save_table
+from src.corpus import DATA, RESULTS, ROOT, TOT, load_split, read_json, save_table
+from src.neural_core import SEED
 from src.retrieval import MovieSearch
+from src.sampling import PILOT_IDS, match_threads
+from tools.movie_diagnostics import read
+
+
+def make_sets(mode, rows, ids):
+    split = load_split()
+    if mode == "proxy":
+        groups = match_threads(set(ids))
+        exclude = (
+            {int(x["candidate_id"]) for x in split}
+            | PILOT_IDS
+            | set(random.Random(SEED).sample(sorted(groups), 80))
+        )
+        lookup = {}
+        with TOT.open(encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+                if r["QuestionBody"].strip() and r["wikipediaURL"]:
+                    lookup.setdefault(r["threadURL"], r["QuestionBody"])
+        selected = [(groups[i][0][0], i) for i in sorted(set(groups) - exclude)]
+        return {f"p{j:03d}": (lookup[t], i) for j, (t, i) in enumerate(selected)}
+    texts = read_json(DATA / "queries/texts.json")
+    qids = {r["qid"] for r in rows if r["split"] == mode}
+    return {r["qid"]: (texts[r["qid"]], int(r["candidate_id"])) for r in split if r["qid"] in qids}
 
 
 def check(engine, split):
-    rows = load(RESULTS / "movies-v5/all-ranks.csv")
-    queries = make_sets(split, RESULTS / "kaggle-v3", engine.ids)
+    rows = read(RESULTS / "movies-v5/all-ranks.csv")
+    queries = make_sets(split, rows, engine.ids)
     ranks = []
     for r in rows:
         if r["split"] != split:
@@ -42,12 +65,11 @@ def check(engine, split):
             print(split, len(ranks), flush=True)
     if len(ranks) != len(queries):
         raise ValueError(split)
-    out = RESULTS / "checks"
-    out.mkdir(exist_ok=True)
-    save_table(out / f"live-{split}.csv", ranks)
     for field in ["cached", "live", "cached_ce", "live_ce"]:
         a = np.array([r[field] for r in ranks])
         print(split, field, (a <= 10).sum(), (a <= 100).sum(), (1 / a).mean(), flush=True)
+
+    return ranks
 
 
 if __name__ == "__main__":
@@ -57,5 +79,5 @@ if __name__ == "__main__":
             RESULTS / "kaggle-v3" if (RESULTS / "kaggle-v3/cache").is_dir() else RESULTS / "rebuild"
         ),
     )
-    for split in ("dev", "proxy"):
-        check(engine, split)
+    rows = check(engine, "dev") + check(engine, "proxy")
+    save_table(RESULTS / "checks/live.csv", rows)

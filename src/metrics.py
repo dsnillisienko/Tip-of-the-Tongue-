@@ -1,4 +1,4 @@
-from math import log2
+from math import comb, log2
 from statistics import mean
 
 
@@ -62,3 +62,24 @@ def aggregate(per_query):
     return {
         key: mean(row[key] for row in per_query) for key in per_query[0] if key != "target_rank"
     }
+
+
+def paired(rs, method, baseline, cut):
+    wins = sum(v[method] <= cut < v[baseline] for v in rs)
+    losses = sum(v[baseline] <= cut < v[method] for v in rs)
+    discordant = wins + losses
+    p = min(
+        1.0,
+        2 * sum(comb(discordant, i) for i in range(min(wins, losses) + 1)) / 2**discordant,
+    )
+    return dict(
+        method=method,
+        baseline=baseline,
+        k=cut,
+        n=len(rs),
+        hits_new=sum(r[method] <= cut for r in rs),
+        hits_old=sum(r[baseline] <= cut for r in rs),
+        wins=wins,
+        losses=losses,
+        p_exact=p,
+    )

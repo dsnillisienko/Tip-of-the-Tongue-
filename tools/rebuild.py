@@ -3,17 +3,30 @@ import hashlib
 import shutil
 import subprocess
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from nltk.stem.snowball import SnowballStemmer
+from src.bm25 import build_index, tokenize
 from src.corpus import DATA, INDEX, RESULTS, ROOT, plots, read_json, sha256, write_json
 from src.neural_core import OVERLAP, SEED, WIDTH, WINDOW
 from src.neural_models import Frozen, cached_array, digest, pack_plots
 from src.retrieval import ENCODER, RERANKER
 from src.splade import CONFIG, WEIGHTS
+
+
+def build_stems():
+    stem = lru_cache(None)(SnowballStemmer("english").stem)
+    docs = ((i, " ".join(map(stem, tokenize(plot)))) for i, plot in plots())
+    folder = DATA / "stems"
+    build_index(docs, folder)
+    if read_json(folder / "lengths.json") != read_json(INDEX / "lengths.json"):
+        raise ValueError("Изменилась длина пересказов")
+    print(len(read_json(folder / "offsets.json")), "основ")
 
 
 def dense(ids, texts, encoder, out, device):
@@ -82,7 +95,7 @@ def run(a):
             "Распакуй search.moviepack и укажи --models или подготовь снимки Hugging Face"
         )
     call("reproduce.py", "--judgments", a.judgments, "--count", "30")
-    call("tools/build_stems.py")
+    build_stems()
     call(
         "tools/build_splade.py",
         "--config",

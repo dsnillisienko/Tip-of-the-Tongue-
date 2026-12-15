@@ -5,45 +5,14 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from movie_signals import table, settings
-from audit_summary import paired
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.corpus import RESULTS, save_table
+from src.metrics import paired
 
 
 def read(path):
     with path.open(encoding="utf8") as f:
         return list(csv.DictReader(f))
-
-
-def run(a):
-    combined = read(a.out / "cascade-ranks.csv")
-    rows = []
-    for split in ["dev", "proxy"]:
-        z = np.load(a.out / f"retrieval-{split}-top.npz")
-        ranks = read(a.out / f"retrieval-{split}-ranks.csv")
-        assert list(z["keys"]) == [r["qid"] for r in ranks]
-        for k in z.files:
-            if k == "keys":
-                continue
-            top = z[k]
-            assert all(len(set(v)) == 100 for v in top)
-            for i, row in enumerate(ranks):
-                target = int(row["target"])
-                rank = int(row[k])
-                assert top[i, rank - 1] == target if rank <= 100 else target not in top[i]
-        for row in ranks:
-            old = combined[len(rows)]
-            assert row["qid"] == old["qid"] and row["target"] == old["target"]
-            rows.append(
-                {
-                    **{k: row[k] for k in list(row)[:5]},
-                    **{k: int(v) for k, v in {**row, **old}.items() if k not in list(row)[:5]},
-                }
-            )
-    assert len(set(r["target"] for r in rows)) == len(rows) == 365
-    assert len(combined) == len(rows)
-    table(a.out / "all-ranks.csv", rows)
-    summarize(a.out, rows)
 
 
 def summarize(folder, rows):
@@ -104,19 +73,14 @@ def summarize(folder, rows):
                                 updated=cov[r["target"]]["used"],
                             )
                         )
-    table(folder / "all-summary.csv", measures)
-    table(folder / "paired.csv", comparisons)
-    table(folder / "changes.csv", cases)
+    save_table(folder / "all-summary.csv", measures)
+    save_table(folder / "paired.csv", comparisons)
+    save_table(folder / "changes.csv", cases)
     print("Verified", len(rows), "queries,", len(measures) // 6, "systems")
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(add_help=False)
-    p.add_argument("--from-ranks", type=Path)
-    args, rest = p.parse_known_args()
-    if args.from_ranks:
-        if rest:
-            p.error("Для --from-ranks нужен только каталог с all-ranks.csv и coverage.csv")
-        summarize(args.from_ranks, read(args.from_ranks / "all-ranks.csv"))
-    else:
-        run(settings().parse_args())
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--from-ranks", type=Path, default=RESULTS / "movies-v5")
+    folder = parser.parse_args().from_ranks
+    summarize(folder, read(folder / "all-ranks.csv"))

@@ -1,13 +1,12 @@
-import csv
 import sys
 from pathlib import Path
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from src.corpus import RESULTS
+from src.corpus import RESULTS, save_table
 from src.neural_core import reorder
-from src.neural_pipeline import save_table
+from tools.movie_diagnostics import read, summarize
 
 
 def holm(p):
@@ -20,13 +19,9 @@ def holm(p):
     return adj
 
 
-def load(path):
-    with path.open(encoding="utf8") as f:
-        return list(csv.DictReader(f))
-
-
 def compare(folder, out):
-    rows = load(folder / "all-ranks.csv")
+    rows = read(folder / "all-ranks.csv")
+    summarize(folder, rows)
     summaries = []
     details = []
     for method in ["base", "triple-z", "combined-triple"]:
@@ -68,7 +63,7 @@ def compare(folder, out):
                 )
     comparisons = [
         r
-        for r in load(folder / "paired.csv")
+        for r in read(folder / "paired.csv")
         if r["split"] == "proxy"
         and r["k"] == "10"
         and r["baseline"] == "base-short-rrf"

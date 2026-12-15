@@ -18,8 +18,6 @@ results/selected/missing.csv
 search.sha256
 models/
 results/kaggle-v3/cache/
-results/dev-v4/retrieval.npz
-results/movies-v5/retrieval-*-top.npz
 results/kaggle-v3/passage-map.npz
 
 .env
@@ -34,3 +32,13 @@ kaggle.json
 /report/Demo.mp4
 /demo.py
 /demo.html
+
+results/cp2-*/
+results/dev-proxy/
+results/checks/ranks.csv
+results/movies-v5/changes.csv
+results/movies-v5/paired.csv
+results/final/*-only/*.csv
+results/final/*-only/significance.json
+!results/final/*-only/metrics.csv
+.ipython/

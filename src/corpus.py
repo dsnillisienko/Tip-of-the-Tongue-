@@ -100,3 +100,12 @@ def prepare_queries(rows):
 
     write_json(DATA / "queries/texts.json", queries)
     return queries
+
+
+def save_table(path, rows):
+    if not rows:
+        return
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)

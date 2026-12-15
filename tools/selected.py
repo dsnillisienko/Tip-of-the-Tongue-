@@ -6,16 +6,23 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audit_summary import paired
 from src.bm25 import BM25
-from src.corpus import CONFIG, DATA, INDEX, RESULTS, ROOT, load_split, read_json, write_json
+from src.corpus import (
+    CONFIG,
+    DATA,
+    INDEX,
+    RESULTS,
+    ROOT,
+    load_split,
+    read_json,
+    save_table,
+    write_json,
+)
 from src.judgments import select_test
-from src.metrics import aggregate, evaluate
+from src.metrics import aggregate, evaluate, paired
 from src.neural_core import SEED, order_scores, zscore
-from src.neural_pipeline import save_table
 
-OUT = RESULTS / "selected"
+OUT = RESULTS / "rebuild/selected"
 NAMES = ["B1", "dense", "base-z", "triple-z", "triple-z-max3-rrf"]
 
 
