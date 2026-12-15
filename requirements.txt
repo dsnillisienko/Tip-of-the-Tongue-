@@ -1,0 +1,11 @@
+numpy==2.2.6
+torch==2.13.0
+transformers==5.16.1
+safetensors==0.8.0
+nltk==3.9.1
+pandas==2.3.3
+scikit-learn==1.7.2
+threadpoolctl==3.5.0
+black==24.8.0
+nbformat==5.10.4
+huggingface_hub==1.29.0

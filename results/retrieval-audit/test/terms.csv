@@ -1,0 +1,121 @@
+qid,method,role,id,title,matched,score,terms
+test-01,B1,target,27858537,The Mangler 2,14,34.325,computer school 2 watching alive building now very around first
+test-01,B1,winner,24626370,Teenage Dirtbag,40,62.202,school doing know sure how very because whole really trying
+test-01,stem-tf,target,27858537,The Mangler 2,7,34.938,#comput #build #school #now #end #start #first
+test-01,stem-tf,winner,241171,Weird Science,18,45.464,#comput #boy #school #apolog #not #group #do #end #room #start
+test-02,B1,target,12213159,Terror Toons,12,21.886,doctor monster saw find two then while out when off
+test-02,B1,winner,8589723,"Shake, Rattle & Roll 8",19,45.141,monster saw purple terrible killed find off while old one
+test-02,stem-tf,target,12213159,Terror Toons,7,19.667,#monster #experi #doctor #laugh #two #while #off
+test-02,stem-tf,winner,1947226,The Monster Squad,12,32.998,#monster #kind #kid #teen #kill #old #day #experi #befor #not
+test-03,B1,target,1103547,Brainstorm,33,80.202,tape experience recording experiences scientists heart viewing realizing death records
+test-03,B1,winner,1103547,Brainstorm,33,80.202,tape experience recording experiences scientists heart viewing realizing death records
+test-03,stem-tf,target,1103547,Brainstorm,23,98.073,#tape #experi #record #scientist #heart #death #realiz #view #attack #play
+test-03,stem-tf,winner,1103547,Brainstorm,23,98.073,#tape #experi #record #scientist #heart #death #realiz #view #attack #play
+test-04,B1,target,3038054,A Nightmare on Elm Street 5: The Dream Child,20,32.314,dream shower child scene there sees anything middle can saying
+test-04,B1,winner,11335015,Avishkaar,25,51.676,flashback think couldn child remember movie t anything sees bed
+test-04,stem-tf,target,3038054,A Nightmare on Elm Street 5: The Dream Child,8,18.083,#shower #dream #child #middl #see #same #say #young
+test-04,stem-tf,winner,3832964,Irreconcilable Differences,14,33.68,#parent #ignor #woman #flashback #attent #same #child #long #see #know
+test-05,B1,target,839705,The Big Hit,12,22.376,gagged scenes enters re film also not up t one
+test-05,B1,winner,3452126,Angel-A,27,54.769,why woman sitting lets good else anything helps may actually
+test-05,stem-tf,target,839705,The Big Hit,5,10.167,#gag #hold #enter #not #leav
+test-05,stem-tf,winner,10794581,Nightmare Detective,20,39.955,#couch #procedur #enter #woman #help #hand #speak #wake #sleep #young
+test-07,B1,target,415156,XXX,9,16.809,agent diner things scene many place only out two
+test-07,B1,winner,23302133,Mr. Troop Mom,13,36.566,mom killer big things never job place would there so
+test-07,stem-tf,target,415156,XXX,6,16.973,#diner #agent #work #mani #place #two
+test-07,stem-tf,winner,2997355,It Could Happen to You,8,35.598,#diner #waitress #work #prospect #job #kind #peopl #know
+test-08,B1,target,20461830,A Frozen Flower,35,65.468,king royal lovers heads watched relationship realizes strange lover prison
+test-08,B1,winner,31140821,Ambuli,47,71.123,field painting strange army same place inside some there very
+test-08,stem-tf,target,20461830,A Frozen Flower,25,71.423,#king #lover #royal #castrat #strang #emperor #head #realiz #two #bear
+test-08,stem-tf,winner,20461830,A Frozen Flower,25,71.423,#king #lover #royal #castrat #strang #emperor #head #realiz #two #bear
+test-09,B1,target,983692,Sybil,3,4.539,mother young s
+test-09,B1,winner,24341490,Lady Black Rose,4,25.107,enemas tortures giving s
+test-09,stem-tf,target,983692,Sybil,3,5.006,#mother #give #young
+test-09,stem-tf,winner,7940609,Wife to be Sacrificed,7,21.721,#enema #tie #tortur #young #give #two #mother
+test-10,B1,target,35934352,The Girl and Death,3,11.174,hotel love old
+test-10,B1,winner,29258343,I Give My First Love to You,21,49.965,went died decided became letter wanted doctor visited however years
+test-10,stem-tf,target,35934352,The Girl and Death,3,21.894,#hotel #old #love
+test-10,stem-tf,winner,34980461,Ustad Hotel,13,48.472,#hotel #stay #univers #studi #cost #old #want #food #due #go
+test-11,B1,target,3842309,K-PAX,8,9.05,away so can where out not up when
+test-11,B1,winner,12014701,Billi,14,37.622,basically least figure scene much even can so off not
+test-11,stem-tf,target,3842309,K-PAX,3,5.698,#figur #away #not
+test-11,stem-tf,winner,31052739,Zoomates,7,32.487,#sprinkler #wash #off #littl #see #go #away
+test-12,B1,target,13166007,Neon Maniacs,4,17.146,monsters horror some one
+test-12,B1,winner,3088906,The Kid & I,18,36.907,guy movie bad park think well end some up all
+test-12,stem-tf,target,13166007,Neon Maniacs,2,15.35,#monster #horror
+test-12,stem-tf,winner,24870348,Stan Helsing,9,34.848,#monster #van #park #end #bad #toward #girlfriend #parti #kill
+test-14,B1,target,3866200,The Guyver,0,0.0,
+test-14,B1,winner,7197997,Plunder and Lightning,24,39.546,don guys want t just believe kind because again so
+test-14,stem-tf,target,3866200,The Guyver,2,11.343,#suit #alien
+test-14,stem-tf,winner,23825607,Meatball Machine,7,33.018,#alien #fight #factori #monster #look #death #side
+test-15,B1,target,664496,The Last Seduction,22,47.024,rape rough tied lawyer sex plot name live taken town
+test-15,B1,winner,5388717,I'm Not There,42,64.569,m think plays course custody hotel live jail name got
+test-15,stem-tf,target,664496,The Last Seduction,17,44.883,#lawyer #rape #rough #kill #man #tie #sex #mind #tell #happen
+test-15,stem-tf,winner,26720310,Hostel: Part III,25,55.261,#guy #mouth #room #hotel #kill #end #start #away #spray #walk
+test-16,B1,target,4523010,Strange Invaders,6,17.919,alien hands years now only s
+test-16,B1,winner,205512,Monty Python's The Meaning of Life,26,46.65,middle cheesy brown large suit aged man wearing lot stand
+test-16,stem-tf,target,4523010,Strange Invaders,3,13.058,#alien #hand #now
+test-16,stem-tf,winner,205512,Monty Python's The Meaning of Life,20,45.809,#middl #cheesi #brown #larg #wear #age #suit #man #leg #minut
+test-17,B1,target,6843857,The Bermuda Depths,26,62.299,turtle boat beach sea ocean giant woman mysterious young friend
+test-17,B1,winner,6843857,The Bermuda Depths,26,62.299,turtle boat beach sea ocean giant woman mysterious young friend
+test-17,stem-tf,target,6843857,The Bermuda Depths,19,71.162,#turtl #ocean #beach #boat #sea #giant #young #drown #see #drag
+test-17,stem-tf,winner,6843857,The Bermuda Depths,19,71.162,#turtl #ocean #beach #boat #sea #giant #young #drown #see #drag
+test-18,B1,target,20837994,Criminal Lovers,12,31.234,basement woods police sex finally movie city get about one
+test-18,B1,winner,4579403,Acción mutante,13,42.06,stockholm syndrome developed flee sex escape looking very police becomes
+test-18,stem-tf,target,20837994,Criminal Lovers,8,25.84,#basement #wood #polic #sex #final #citi #know #end
+test-18,stem-tf,winner,7605182,Trade,18,43.989,#kidnapp #boy #kidnap #sex #crimin #polic #slave #site #rob #field
+test-19,B1,target,254269,Bill & Ted's Bogus Journey,9,12.228,ready two late made like can one s but
+test-19,B1,winner,4715195,Easter Yeggs,10,44.516,easter bunny kid remember like so when out s but
+test-19,stem-tf,target,254269,Bill & Ted's Bogus Journey,2,4.284,#readi #two
+test-19,stem-tf,winner,4715195,Easter Yeggs,5,36.948,#easter #bunni #kid #pick #part
+test-20,B1,target,29783609,Something Borrowed,7,11.021,wants together friend going movie later s
+test-20,B1,winner,24389140,Idhayam,7,32.773,heroine college hero scenes movie set wants
+test-20,stem-tf,target,29783609,Something Borrowed,6,10.348,#togeth #want #night #spend #friend #later
+test-20,stem-tf,winner,19218944,Ashta Chamma,7,38.67,#heroin #marri #guy #past #coupl #togeth #friend
+test-21,B1,target,2671380,Neighbours,2,5.79,small two
+test-21,B1,winner,2554598,One Week,10,42.155,keaton buster movie re way than end more two s
+test-21,stem-tf,target,2671380,Neighbours,3,14.297,#small #two #fight
+test-21,stem-tf,winner,5564328,Neighbors,4,59.432,#keaton #buster #fenc #separ
+test-22,B1,target,1475272,Bad Boy Bubby,3,8.612,band man up
+test-22,B1,winner,13610020,The Naked Brothers Band: Battle of the Bands,35,66.902,band concert stage music t applause could own tell kid
+test-22,stem-tf,target,1475272,Bad Boy Bubby,3,11.709,#band #beat #man
+test-22,stem-tf,winner,2453986,Clean Pastures,19,79.474,#jazz #music #rhythm #bar #black #low #version #listen #band #open
+test-23,B1,target,203993,The League of Gentlemen,19,26.76,robbery black criminals plan british half crime one meet would
+test-23,B1,winner,15868479,Black August,16,42.718,1960 black would possibly robbery early white years crime late
+test-23,stem-tf,target,203993,The League of Gentlemen,10,20.328,#robberi #half #crimin #black #plan #british #crime #hand #meet #tell
+test-23,stem-tf,winner,69625,The Ladykillers,9,38.871,#banknot #crimin #half #cash #robberi #retriev #crime #plan #tell
+test-24,B1,target,5329751,A Far Off Place,7,16.132,desert boy through help one but s
+test-24,B1,winner,3849792,Green Legend Ran,21,55.949,sand desert food water traveling rescued travel point most boy
+test-24,stem-tf,target,5329751,A Far Off Place,2,11.35,#desert #boy
+test-24,stem-tf,winner,3849792,Green Legend Ran,15,50.966,#sand #desert #travel #food #point #rescu #water #most #upon #boy
+test-25,B1,target,1809458,The Reflecting Skin,5,10.537,small young father finds s
+test-25,B1,winner,5541106,Spider Forest,19,46.395,innocence dark killer remember stands prove dreams road small t
+test-25,stem-tf,target,1809458,The Reflecting Skin,4,10.625,#father #small #young #find
+test-25,stem-tf,winner,12478569,Nazar,11,48.637,#killer #serial #vision #dark #road #strang #whose #pass #see #young
+test-26,B1,target,3954720,Burnt Offerings,16,24.033,old door large seen runs years not some young over
+test-26,B1,winner,36147846,Babycall,34,52.734,somebody door picture thing t would scared remember over found
+test-26,stem-tf,target,3954720,Burnt Offerings,9,16.71,#pictur #old #door #larg #not #run #young #over #one
+test-26,stem-tf,winner,33564741,Count Dracula's Great Love,13,41.992,#awesom #roll #type #round #guy #long #larg #young #over #man
+test-27,B1,target,2564151,Loser,2,4.187,meets out
+test-27,B1,winner,7871980,Call Me Claus,33,61.14,hat says lot everyone doesn t thanks movie reason hope
+test-27,stem-tf,target,2564151,Loser,1,1.944,#meet
+test-27,stem-tf,winner,16047670,Bugs' Bonnets,11,49.947,#hat #wear #say #think #top #end #peopl #head #know #dure
+test-28,B1,target,6335006,Modesty Blaise,3,8.077,getting woman film
+test-28,B1,winner,1686679,Tony Takitani,20,45.344,colour think drawing possibly scene dress most says phone very
+test-28,stem-tf,target,6335006,Modesty Blaise,3,8.884,#crimin #woman #time
+test-28,stem-tf,winner,5188636,Baby Buggy Bunny,11,43.205,#tattoo #bug #dress #bed #man #each #say #while #like #take
+test-29,B1,target,431014,Big Fish,24,36.984,toilet witch glass years girl 10 age think how anything
+test-29,B1,winner,5664063,Recess: Taking the Fifth Grade,33,59.379,kids really t door ll going movie toilet like go
+test-29,stem-tf,target,431014,Big Fish,12,20.527,#toilet #die #witch #glass #girl #age #see #woman #ask #hous
+test-29,stem-tf,winner,5165771,You Must Be Scared,18,39.983,#boy #witch #die #see #door #hous #old #woman #knock #come
+test-30,B1,target,4672611,Teen Witch,8,31.112,hottest guy popular school looking girl life but
+test-30,B1,winner,31802969,Spork,20,67.146,90s 80s unpopular dancing early character air music school late
+test-30,stem-tf,target,4672611,Teen Witch,9,44.134,#popular #hottest #school #guy #look #girl #make #life #becom
+test-30,stem-tf,winner,17929573,Wish Upon a Star,17,58.693,#wish #popular #switch #school #day #danc #boyfriend #guy #open #first
+test-31,B1,target,4469910,The White Dragon,12,28.069,white assassin knowledge fighting woman made not can up about
+test-31,B1,winner,4327959,Cactuses,6,34.865,download file movie made not one
+test-31,stem-tf,target,4469910,The White Dragon,9,36.836,#assassin #white #transfer #woman #knowledg #fight #moment #look #not
+test-31,stem-tf,winner,4469910,The White Dragon,9,36.836,#assassin #white #transfer #woman #knowledg #fight #moment #look #not
+test-32,B1,target,27463222,Vanishing on 7th Street,16,26.041,lights shadows due down go running out going same one
+test-32,B1,winner,23553853,Tormented,21,46.253,kitchen disappear walls lights inside go woman floor house same
+test-32,stem-tf,target,27463222,Vanishing on 7th Street,11,28.067,#light #disappear #due #shadow #down #go #set #seem #same #run
+test-32,stem-tf,winner,30695973,Paranormal Activity 3,18,45.276,#invis #light #hous #bathroom #ceil #kitchen #floor #wall #same #injur

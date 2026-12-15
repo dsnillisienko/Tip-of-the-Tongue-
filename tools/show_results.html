@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tip of the Tongue. Поиск фильма по воспоминаниям</title>
+<style>
+*{box-sizing:border-box}
+body{background:#faf9f4;color:#153331;font:16px/1.48 system-ui,sans-serif;margin:0 auto;width:min(1120px,92%)}
+header,footer,nav,.controls,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:13px}
+header{padding:23px 0 19px;border-bottom:1px solid #bbc9c3}
+a{color:#12574f;text-underline-offset:4px}a:hover,summary:hover{color:#ad3f24}
+nav{gap:18px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13}
+h1{font-size:clamp(36px,5.1vw,65px);letter-spacing:-.04em;margin:33px 0 16px}
+i,.accent{color:#a93c22}
+h2{font-size:clamp(24px,3vw,36px);margin:4px 0 10px}
+.lead{font-size:19px;max-width:900px;margin:14px 0 27px}
+select,button{font:inherit;background:white;border:1px solid #859990;color:#153331;border-radius:5px;min-height:43px;padding:6px 12px;cursor:pointer;max-width:100%}
+select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #af502e;outline-offset:2px}
+button:hover,button.on{background:#145850;border-color:#145850;color:#fff}
+.controls{justify-content:flex-start;margin:12px 0 18px;gap:10px}
+#question{flex:1;max-width:540px}
+#count,.dim,small,footer,.meta{font-size:14px;color:#46615c}
+#count{margin-left:auto}
+.intro{border-top:2px solid #153331;padding:20px 0 5px}
+.intro a{font-size:14px;white-space:nowrap}
+summary{cursor:pointer;color:#145850;font-weight:600;padding:6px 0}
+#source{max-height:252px;overflow:auto;font:18px/1.52 Georgia,serif;max-width:920px;white-space:pre-wrap}
+#short{max-width:1000px;margin:5px 0 8px;font:18px/1.46 Georgia,serif;color:#334c48}
+details[open]+#short{display:none}
+#ranks{margin:13px 0 15px;display:flex;gap:10px 25px;flex-wrap:wrap}
+#ranks span{white-space:nowrap}
+#ranks b{font-variant-numeric:tabular-nums}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:25px 0}
+.column{min-width:0}
+.column select{font-size:19px;font-weight:600;min-height:46px;width:100%;border:0;border-bottom:2px solid #145850;border-radius:0;background:transparent;padding:3px 0}
+.column .meta{margin:9px 0 15px}
+ol{list-style:none;margin:0;padding:0}
+li{border-bottom:1px solid #d4ddd8}
+li summary{list-style:none;display:grid;align-items:baseline;grid-template-columns:32px minmax(0,1fr) 30px;gap:8px;padding:10px;font-size:16px;font-weight:500;color:#183334}
+li summary::-webkit-details-marker{display:none}
+li summary .name{overflow-wrap:anywhere}
+li .grade{text-align:center;font-weight:700}
+.g2{background:#d9ede4}
+.g2 .grade,.g2 .name{color:#12574f;font-weight:750}
+.g1{background:#f9e5d8}
+.g1 .grade,.g1 .name{color:#9d341d}
+.explain{padding:0 14px 14px 50px;font-size:14px}
+.explain p{margin:2px 0 7px}
+.legend{font-size:14px;color:#46615c}
+section.more{margin:35px 0 22px}
+.scroll{overflow:auto}
+table{min-width:630px;border-collapse:collapse;width:100%;margin:10px 0}
+th,td{text-align:right;padding:9px;border-bottom:1px solid #cbd7d2;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+tbody tr:nth-child(4){background:#d9ede4;font-weight:700}
+footer{padding:24px 0 50px;border-top:1px solid #bbc9c3}
+#guide{max-width:950px}
+@media(max-width:760px){.columns{grid-template-columns:1fr;gap:18px}#count{margin-left:0}#question{flex-basis:100%;max-width:100%}.controls{gap:8px}nav{gap:10px 14px}button,select{font-size:15px}.intro{padding-top:16px}.lead{font-size:16px}}
+</style>
+<header><b>Данил Лисиенко</b><nav><a href="report/Slides.pdf">Слайды</a><a href="report/Tip-of-the-Tongue.pdf">Отчёт</a><a href="#metrics">Метрики</a><a href="README.md">README</a></nav></header>
+<main>
+<h1>Как назывался <i>тот фильм?</i></h1>
+<p class="lead">Среди 42 306 сюжетов гибрид нашёл нужный фильм в первой десятке на 8 из 30 запросов, BM25 на 2 из 30. Здесь можно сравнить сохранённые результаты пяти систем.</p>
+<div class="controls">
+<select id="filter" aria-label="Отбор вопросов"><option value="all">Все вопросы</option><option value="examples">Три примера</option><option value="wins">Выигрыш у BM25 по Hit@10</option><option value="miss">Промах гибрида</option><option value="rerank">За пределами топ-20</option></select>
+<select id="question" aria-label="Выбор вопроса"></select>
+<button id="back" aria-label="Предыдущий вопрос">Назад</button><button id="next">Дальше</button><span id="count"></span>
+</div>
+<section class="intro" aria-live="polite">
+<div class="line"><h2 id="target"></h2><a id="origin" rel="noopener noreferrer" target="_blank">Источник вопроса</a></div>
+<details id="expand"><summary>Полный вопрос зрителя</summary><p lang="en" id="source"></p></details><p lang="en" id="short"></p>
+<div id="ranks"></div>
+<div class="legend">Числа выше обозначают места искомого фильма. В списках ниже 2 означает точный ответ, 1 частичное совпадение, 0 недостаточно совпадений. Нажмите на фильм, чтобы увидеть основание оценки.</div>
+</section>
+<div class="columns">
+<section class="column"><select aria-label="Система слева" id="left"></select><p class="meta" id="leftinfo"></p><ol id="leftlist"></ol></section>
+<section class="column"><select aria-label="Система справа" id="right"></select><p class="meta" id="rightinfo"></p><ol id="rightlist"></ol></section>
+</div>
+<section id="metrics" class="more">
+<h2>Качество на 30 вопросах</h2>
+<div class="scroll"><table><thead><tr><th>Система</th><th>nDCG@10</th><th>MAP</th><th>MRR</th><th>В топ-10</th></tr></thead><tbody id="table"></tbody></table></div>
+<p id="guide">Модель выбирал на 20 отдельных вопросах. С реранкером и без него получилось по 7 попаданий в десятку. У гибрида без реранкера выше target MRR, поэтому оставил его.</p>
+<p>Разметку 1 134 пар я делегировал ИИ. В Hit@10 считаю только искомый фильм. В nDCG@10, MAP и MRR учитываю и частичные совпадения. На этих запросах я уже разбирал ошибки ранних версий.</p>
+<nav><a href="results/final/positions.csv">Все позиции</a><a href="results/final/new-hits.csv">Шесть новых попаданий</a><a href="results/final/significance.json">Парные тесты</a><a href="data/judgments/audit.tsv">Разметка</a><a href="results/movies-v5/compare.html">60 экспериментов</a></nav>
+</section>
+</main>
+<footer><span>Tip of the Tongue, Deep Learning for Search, 2026</span><nav><a href="https://github.com/microsoft/Tip-of-the-Tongue-Known-Item-Retrieval-Dataset-for-Movie-Identification">Microsoft ToT</a><a href="https://www.cs.cmu.edu/~ark/personas/">CMU</a><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></nav></footer>
+<script>
+const data=__DATA__
+const id=x=>document.getElementById(x)
+const names=['BM25','MiniLM','BM25 и MiniLM','Гибрид с SPLADE','Гибрид с реранкером']
+const label=['BM25','MiniLM','Две модели','Гибрид','Гибрид с CE']
+const node=(tag,s='',cls='')=>{const e=document.createElement(tag);e.className=cls;e.textContent=s;return e}
+const fixed=x=>Number(x).toFixed(4).replace('.',',')
+const film=k=>{let [title,y]=data.names[k];return title+(y?' ('+y+')':'')}
+const opts=(el,arr)=>{el.replaceChildren(...arr.map(([v,t])=>new Option(t,v)))}
+const all=data.examples, pick=id('question'), group=id('filter')
+const sides=['left','right']
+let rows=all
+for(const side of sides){
+ opts(id(side),names.map((s,i)=>[i,s]))
+ id(side).value=side==='left'?3:0
+ id(side).onchange=()=>show(side)
+}
+function show(side){
+ const q=rows[pick.selectedIndex],run=q.runs[Number(id(side).value)]
+ id(side+'info').textContent='Место ответа '+run.rank.toLocaleString('ru')+'   /   nDCG@10 = '+fixed(run.ndcg)
+ const list=id(side+'list')
+ list.replaceChildren()
+ run.top.forEach(([mid,g,src,why],i)=>{
+  const li=node('li','','g'+g),d=node('details'),s=node('summary')
+  s.append(node('small',String(i+1).padStart(2,'0')),node('span',film(mid),'name'),node('span',String(g),'grade'))
+  const box=node('div','','explain')
+  box.append(node('p',why),node('small',(src==='ai_extension'?'Дополнительная оценка ИИ':'Оценка ИИ из исходного пула')+' / Wikipedia ID '+mid))
+  d.append(s,box);li.append(d);list.append(li)
+ })
+}
+function render(){
+ const q=rows[pick.selectedIndex]
+ id('target').textContent=film(q.target)
+ id('source').textContent=q.text
+ id('short').textContent=q.text.length>255?q.text.slice(0,255).replace(/\s+\S*$/,'')+'…':q.text
+ id('expand').open=false
+ id('origin').href=q.url
+ id('count').textContent=(pick.selectedIndex+1)+' из '+rows.length
+ id('ranks').replaceChildren(...q.runs.map((r,i)=>{const t=node('span',label[i]+' ');t.append(node('b',r.rank.toLocaleString('ru'),r.rank<=10?'accent':''));return t}))
+ sides.forEach(show)
+}
+function filter(prefer){
+ rows=all.filter(q=>({all:true,examples:['test-03','test-08','test-15'].includes(q.qid),wins:q.runs[0].rank>10&&q.runs[3].rank<=10,miss:q.runs[3].rank>10,rerank:q.runs[3].rank>20}[group.value]))
+ opts(pick,rows.map(q=>[q.qid,q.qid+'   '+film(q.target)]))
+ if(rows.some(q=>q.qid===prefer))pick.value=prefer
+ render()
+}
+group.onchange=()=>filter()
+pick.onchange=render
+for(const [key,step] of [['back',-1],['next',1]])id(key).onclick=()=>{pick.selectedIndex=(pick.selectedIndex+rows.length+step)%rows.length;render()}
+for(const [i,r] of data.scores.entries()){
+ const tr=node('tr')
+ for(const text of [names[i],...['nDCG@10','MAP','MRR'].map(m=>fixed(r[m])),Math.round(r['Hit@10']*30)+'/30'])tr.append(node('td',text))
+ id('table').append(tr)
+}
+filter('test-08')
+</script>
+</html>

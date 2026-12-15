@@ -1,0 +1,29 @@
+{
+  "test_size": 30,
+  "seed": 20260605,
+  "method": "Two-sided exact McNemar on Hit@10 with 50,000 paired bootstrap samples. Secondary to pooled nDCG comparison.",
+  "comparisons": {
+    "CE@20 vs B0": {
+      "delta_Hit10": -0.06666666666666667,
+      "wins": 0,
+      "losses": 2,
+      "ties": 28,
+      "p_exact": 0.5,
+      "paired_bootstrap95": [
+        -0.16666666666666666,
+        0.0
+      ]
+    },
+    "CE@20 vs B1": {
+      "delta_Hit10": -0.06666666666666667,
+      "wins": 0,
+      "losses": 2,
+      "ties": 28,
+      "p_exact": 0.5,
+      "paired_bootstrap95": [
+        -0.16666666666666666,
+        0.0
+      ]
+    }
+  }
+}

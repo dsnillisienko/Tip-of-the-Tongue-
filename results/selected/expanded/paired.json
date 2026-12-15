@@ -1,0 +1,11 @@
+{
+  "method": "triple-z",
+  "baseline": "B1",
+  "k": 10,
+  "n": 30,
+  "hits_new": 8,
+  "hits_old": 2,
+  "wins": 6,
+  "losses": 0,
+  "p_exact": 0.03125
+}

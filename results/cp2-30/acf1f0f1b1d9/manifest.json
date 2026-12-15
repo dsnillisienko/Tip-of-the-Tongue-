@@ -1,0 +1,22 @@
+{
+  "mode": "cp2-30",
+  "config": {
+    "seed": 20260605,
+    "k1": 1.5,
+    "b": 0.75,
+    "pool_depth": 10,
+    "stopwords": "a an the and or as if of to in on at for from by with is are was were be been being has have had do does did he him his she her it its they them their who what which that this these those himself herself itself i me my we our you your"
+  },
+  "n_docs": 42306,
+  "avgdl": 316.1258923084196,
+  "vocabulary": 141017,
+  "query_count": 30,
+  "pools_checked": 80,
+  "sha256": {
+    "MovieSummaries.tar.gz": "6c3bd3d42046c4b87e2267f2e2599ba6f651b8ad23a8998237c3d2bb338ac559",
+    "ToT.txt": "3e52bef296aa9d64502232674c45cddb2f8c7be2a642d4802899671d855c2cee",
+    "split.jsonl": "83b5dc4fae825d2a5b2a31dc087d8bac48363779fd9b61ee64242f96e1331e81",
+    "baseline.json": "38a72f5ae7adb506731a5e9533d8470bf99caf0918c4a5a2a2275d8d8ae572b9",
+    "judgments": "acf1f0f1b1d904ed4de301993d1871b05dc69ffd454a8bb36d8719e53c8b89f3"
+  }
+}

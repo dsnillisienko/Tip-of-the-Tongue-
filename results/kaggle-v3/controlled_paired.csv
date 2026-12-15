@@ -1,0 +1,25 @@
+system,comparison,film_count,delta_Hit10,delta_RR
+B0,true minus absent,10,0.4,0.16955816002986285
+B0,false minus absent,10,0.0,-0.05150827281796748
+B0,false minus true,10,-0.4,-0.2210664328478303
+B1,true minus absent,10,0.3,0.1521920551846164
+B1,false minus absent,10,0.0,-0.051366973785300675
+B1,false minus true,10,-0.3,-0.2035590289699171
+D0-prefix,true minus absent,10,0.1,0.02261130299259593
+D0-prefix,false minus absent,10,-0.1,-0.08934611298279774
+D0-prefix,false minus true,10,-0.2,-0.11195741597539369
+Dmean,true minus absent,10,0.0,0.06422501492681004
+Dmean,false minus absent,10,-0.2,-0.06789392832984185
+Dmean,false minus true,10,-0.2,-0.1321189432566519
+D1-MaxP,true minus absent,10,0.2,0.17558127470485602
+D1-MaxP,false minus absent,10,-0.1,-0.09740758581183281
+D1-MaxP,false minus true,10,-0.3,-0.2729888605166888
+Hybrid-RRF,true minus absent,10,0.3,0.3607201656124526
+Hybrid-RRF,false minus absent,10,0.0,-0.03636916785778547
+Hybrid-RRF,false minus true,10,-0.3,-0.3970893334702382
+CE@20,true minus absent,10,0.5,0.3342050140973011
+CE@20,false minus absent,10,-0.1,-0.09818443592305352
+CE@20,false minus true,10,-0.6,-0.4323894500203547
+CE@100,true minus absent,10,0.6,0.4946077319054812
+CE@100,false minus absent,10,-0.2,-0.12337679634237327
+CE@100,false minus true,10,-0.8,-0.6179845282478544

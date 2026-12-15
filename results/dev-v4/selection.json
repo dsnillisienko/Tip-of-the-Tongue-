@@ -1,0 +1,397 @@
+{
+  "dev-01": {
+    "sentences": [
+      "\"hi.",
+      "i am looking for the name of this strange movie i watched years ago.",
+      "(probably 2006-2010) the movie was in english, on ifc and in color.",
+      "the plot was very weird but from what i can remember it started with a fat girl/lady who hated her life.",
+      "she at one point runs away and lies on a rock.",
+      "a guy in a truck stops and has sex with her.",
+      "from that point she is pregnant and soon gives birth to her daughter named candy/candi.",
+      "the movie continues to show that the lady is miserable and wants to be a icon or famous or a model.",
+      "eventually her next door neighbors or some people she knows use her for murders and crimes and make it seem like they are agents and she is doing art or “preforming”.",
+      "eventually i think candy/candi is killed off by her mom.",
+      "the neighbor people go on trial to convict the main character of her crimes, the main character is killed off by the electric chair.",
+      "i know this is rather vague but i hope this is enough information.",
+      "this is all i can remember.",
+      "thanks for any help.\""
+    ],
+    "answer": "3,7,10,11",
+    "indices": [],
+    "status": "format",
+    "query": "strange ifc weird started fat girl lady hated life point runs away lies rock guy truck stops sex point pregnant soon gives birth daughter named candy candi continues lady miserable wants icon famous model eventually door neighbors people knows use murders crimes make agents doing art preforming eventually candy candi killed off mom neighbor people go trial convict crimes killed off electric chair rather vague enough information",
+    "bypass": false
+  },
+  "dev-02": {
+    "sentences": [
+      "\"this is a movie i barely remember watching when i was visiting my dad.",
+      "i believe it was a movie made for tv.",
+      "i was about 7 or 8 years old at the time.",
+      "i think it was made in the 90’s and it was in color.",
+      "even though the movie took place in india or some place like that, it was in english.",
+      "the only scene i remember vividly is a scene where some guy wearing a turban says a prayer to a gold statue of a giant cobra.",
+      "the statue comes to life and says something intimidating.",
+      "the turban guy’s bodyguard (a bald guy wearing an eye patch) shoots at the gold cobra with a rifle, but gets eaten.",
+      "the cobra then turns the turban guy into a pig.",
+      "the other thing i remember about this is the main character.",
+      "he looked similar to tarzan, but he wore pants and had some kind of weapon strapped across his back.\""
+    ],
+    "answer": "6, 10, 11",
+    "indices": [
+      6,
+      10,
+      11
+    ],
+    "status": "ok",
+    "query": "guy wearing turban says prayer gold statue giant cobra looked similar tarzan wore pants kind weapon strapped across",
+    "bypass": false
+  },
+  "dev-03": {
+    "sentences": [
+      "i remember this film about two kids (or maybe just a boy) living with their grandparents and constantly being scared by this creepy woman with long dark hair who seems to be stalking them at first it seems like she’s the antagonist but later it’s revealed the children are hers (the product of her father’s rape).",
+      "i also distinctly remember a scene (maybe the mother’s flashback?) where the father has the dark haired woman tied up and seems to be bleeding her dry.",
+      "any clues??"
+    ],
+    "answer": "1, 2",
+    "indices": [
+      1,
+      2
+    ],
+    "status": "ok",
+    "query": "two kids boy living grandparents constantly scared creepy woman long dark hair stalking first antagonist later revealed children hers product father rape distinctly mother flashback father dark haired woman tied bleeding dry",
+    "bypass": false
+  },
+  "dev-04": {
+    "sentences": [
+      "\"ok, so my hubby, brother-in-law, and i rented a movie from redbox in the mid 2000’s (around the time streaming was becoming big) and i gotta say, we were glad we only paid a buck for it.",
+      "this movie was so bad we talked and joked through the entire thing like the robots out of mst3k.",
+      "but it bothers me that none of us can remember the name of the movie or what it was about.",
+      "the only thing any of us really remember was it took place is completely or mostly in a third world country and near the end this woman, american i think, was standing either topless or naked in a bunch of mud and was surrounded by young boys.",
+      "most of whom were somewhere around 12-14 years old.",
+      "and they start covering her in mud and as they do so, they are groping her breasts and ass.",
+      "not sure if they were supposed to, but they were.",
+      "i think this scene stuck with us because it was about the best part of the movie and the only thing even relatively exciting that happened.",
+      "we kept watching hoping that it would get better at some point.",
+      "that someone didn’t actually, from start to finish, make a movie that terrible.",
+      "i hope someone can help, because i would really like that know what that movie was supposed to be about and what it was called."
+    ],
+    "answer": "2, 4, 8, 10,",
+    "indices": [],
+    "status": "format",
+    "query": "ok hubby brother law rented redbox streaming becoming big gotta glad paid buck bad talked joked entire robots mst3k bothers none took place completely mostly third world country near end woman american standing topless naked bunch mud surrounded young boys most whom somewhere old start covering mud groping breasts ass not supposed stuck best relatively exciting happened kept hoping better point start finish make terrible supposed",
+    "bypass": false
+  },
+  "dev-05": {
+    "sentences": [
+      "\"so i saw this in the late 90s possibly early 20s on tv,  it was a colour film in english.",
+      "i only remember one scene but it stuck with me.",
+      "it has these people dressed up like its halloween and they are partying in what seemed to be underground, and then something attacks them.",
+      "it’s all shots designed to hide what’s killing them, but eventually the first person (a black guy dressed as a basketball player ) gets to this door and yells at a larger guy (fat guy) to open the door, but the guy doesn’t.",
+      "the basketball guy is reaching through a slit in the door trying to open it and then there’s a bunch of noises.",
+      "the large guy grabs the arm and it comes out.",
+      "so he’s there holding a severed arm.",
+      "it then cuts to what i think is the main character (a dude) showering.",
+      "as i was watching with my younger sis that’s when i had to change the channel.",
+      "have always wanted to see the end.",
+      "i know it’s vague but any help would be appreciated.\""
+    ],
+    "answer": "1,3,6,8,10",
+    "indices": [],
+    "status": "format",
+    "query": "90s 20s stuck people dressed halloween partying seemed underground attacks shots designed hide killing eventually first person black guy dressed basketball player door yells larger guy fat guy open door guy basketball guy reaching slit door open bunch noises large guy grabs arm comes holding severed arm cuts dude showering younger sis change wanted end vague appreciated",
+    "bypass": false
+  },
+  "dev-06": {
+    "sentences": [
+      "\"ok i have no clue what this movie is called but i do know it came out in the late 90’s early 2000’s.",
+      "it is about a young monkey(capuchin) who is told to never leave the tree tops.",
+      "the monkey’s are human like in that they talk, wear clothes, and have romantic relationships( or so the preview i saw made it seem this way).",
+      "anyways the protagonist does in fact go below the trees, i think he falls or gets pushed, and that is all i really know.",
+      "i know it’s not disney or any major studios like pixar, universal or the like.",
+      "i want to say it may have been an early anime but again i am not sure.",
+      "if some one can help me i would greatly appreciate it i have wanted to see this movie for a long time but i can never find the name and so can not buy it.\""
+    ],
+    "answer": "1,3,6",
+    "indices": [
+      1,
+      3,
+      6
+    ],
+    "status": "ok",
+    "query": "ok no clue monkey human talk wear clothes romantic relationships preview anime not",
+    "bypass": false
+  },
+  "dev-07": {
+    "sentences": [
+      "\"for the longest time i’ve searched to find the title for this movie but have had no success.",
+      "the movie begins with a brother and sister walking to school.",
+      "they cross the road which is all cobblestone so i’m assuming it’s a european movie.",
+      "as they cross the road, the girl gets hit by a car and put into a coma.",
+      "the family tries everything to wake her but they have no success.",
+      "they finally find a doctor who says he can put the brother into a coma to rescue her and bring her back so he connects their brain waves through wires or something.",
+      "the brother finds his sister at a cabin.",
+      "she is on the pond playing and she slips through the ice.",
+      "her brother runs to save her and can bring her out of the water.",
+      "this wakes her from the coma.",
+      "i believe the girls name is possibly frankie.",
+      "i’m not too sure though.",
+      "i saw this movie before 2010 but after 2000.",
+      "it was on tv.",
+      "it was in color, but very dark.",
+      "please try to find it!",
+      "hopefully someone else remembers this.",
+      "my mom remembers but can’t remember the name of it either :/\""
+    ],
+    "answer": "1,3,4,6,7,8,",
+    "indices": [],
+    "status": "format",
+    "query": "longest searched no success begins brother sister walking school cross road cobblestone assuming european cross road girl hit car put coma family tries everything wake no success finally doctor says put brother coma rescue bring connects brain waves wires brother finds sister cabin pond playing slips ice brother runs save bring water wakes coma girls frankie not though before after dark try hopefully remembers mom remembers",
+    "bypass": false
+  },
+  "dev-08": {
+    "sentences": [
+      "chinese film from the 80’s a coward wants to be trained by shaolin monks but they won’t.",
+      "he does odd jobs for them and learns by watching.",
+      "he washes by throwing a rock in a well and dives through the splash"
+    ],
+    "answer": "1,3",
+    "indices": [
+      1,
+      3
+    ],
+    "status": "ok",
+    "query": "chinese coward wants trained shaolin monks won washes throwing rock dives splash",
+    "bypass": false
+  },
+  "dev-09": {
+    "sentences": [
+      "\"i watched this movie on netflix in 2014 and all i remember is: in the beginning there’s a coffee shop scene…and then a girl falls in love with a guy who is a recovering drug addict.",
+      "they get married and they’re mentored by an older black couple, and then at the end the husband dies of a heart attack playing flag football or something in the park.",
+      "then the old couple adopts the wife and her newborn baby.\""
+    ],
+    "answer": "1,2,3",
+    "indices": [
+      1,
+      2,
+      3
+    ],
+    "status": "ok",
+    "query": "netflix beginning coffee shop girl falls love guy recovering drug addict married mentored older black couple end husband dies heart attack playing flag football park old couple adopts wife newborn baby",
+    "bypass": false
+  },
+  "dev-10": {
+    "sentences": [
+      "i remember watching what i believe to be was a movie with short horror stories or a series.",
+      "it was between 2001 to 2005 i can remember exactly when but it goes like this as much as i can remember.",
+      "an african american male cop and white female cop i think was chasing someone and their car crashed.",
+      "when the lasy cop come too she notices her partner is missing.",
+      "she goes looking for him and ends up in a house i think where i think she goes into a the basement where she finds skulls and stuff and finds this fat white lady.",
+      "in the end all i could remember is the cop waking up in a wheelchair and then she notices her legs and i think arms are amputated.",
+      "ive tried so hard to find this olease help."
+    ],
+    "answer": "3,5,6",
+    "indices": [
+      3,
+      5,
+      6
+    ],
+    "status": "ok",
+    "query": "african american male cop white female cop chasing car crashed ends house basement finds skulls stuff finds fat white lady end cop waking wheelchair notices legs arms amputated",
+    "bypass": false
+  },
+  "dev-11": {
+    "sentences": [
+      "movie from  the early 2000s i believe about three people living in an apartment but never running into each other.",
+      "one woman and two men are in the apartment.",
+      "the woman is the realtor or owner of the apartment and at least one of the guys is a squator/homeless.",
+      "it is a korean or chinese film i think.",
+      "art house flick… i think it won a few awards from film festivals like cannes.",
+      "help if you can!",
+      "?"
+    ],
+    "answer": "3,5,6",
+    "indices": [
+      3,
+      5,
+      6
+    ],
+    "status": "ok",
+    "query": "woman realtor owner apartment least squator homeless art house flick won awards festivals cannes",
+    "bypass": false
+  },
+  "dev-12": {
+    "sentences": [
+      "\"i remember this horror movie where a couple had twins ( baby boys) and the family was being attacked by a demon,when the demon was coming alot of black birds would appear, so the husband went to a witch doctor for help, she was smoking a pipe and she gave him something to protect himself from the demon and she told him when he’s coming back he must wear red carnations or carnations so she knows that its him, in the end he defeated the demon and the birds disappeared.\""
+    ],
+    "answer": "1",
+    "indices": [
+      1
+    ],
+    "status": "ok",
+    "query": "horror couple twins baby boys family attacked demon demon coming alot black birds appear husband went witch doctor smoking pipe gave protect himself demon told coming wear red carnations carnations knows end defeated demon birds disappeared",
+    "bypass": true
+  },
+  "dev-13": {
+    "sentences": [
+      "\"i remember a movie broadcast on teletoon a couple years back.",
+      "it had something to do with monster toys?",
+      "i remember the leader of the monsters looking like a bulldog, another one having one long eyestalk and suction cup feet, and two others who worked together like a slingshot.",
+      "the movie was live action.",
+      "i think the movie started with a “g”, if that helps.\""
+    ],
+    "answer": "1, 3, 5",
+    "indices": [
+      1,
+      3,
+      5
+    ],
+    "status": "ok",
+    "query": "broadcast teletoon couple leader monsters bulldog having long eyestalk suction cup feet two others worked together slingshot started helps",
+    "bypass": false
+  },
+  "dev-14": {
+    "sentences": [
+      "ok.",
+      "so i think i saw this movie on lifetime.",
+      "it’s from the 2000/2015.",
+      "all i remember is a wealthy business man marrying a young realeaste woman.",
+      "then for some business reason he travels a lot to england.",
+      "they are building a beautiful big mansion and the wife gets in a relationship with one of the construction guy and tries to kill her husband.",
+      "can’t remember if they actually do kill him or not.",
+      "also i remember her being really upset about someone ruining all her flowers outside the mansion.",
+      "i think they had 2 kids..and i think it was actually based on a true story help!!!"
+    ],
+    "answer": "4, 7, 9",
+    "indices": [
+      4,
+      7,
+      9
+    ],
+    "status": "ok",
+    "query": "wealthy business man marrying young realeaste woman kill not kids based true",
+    "bypass": false
+  },
+  "dev-15": {
+    "sentences": [
+      "\"i remember watching this movie when i was just a little kid.",
+      "it was in the early 80s when i remember watching it.",
+      "i thought it was a old star wars movie but when asking a friend who is a star wars nut, he couldnt remember the scene.",
+      "but the scene that i remember, there was a man walking through a forest on his way to save, i think, his father and mother, and this huge harry dog like creature gets after him and he hides in a trunk of a tree to escape and the harry monster tries to get to him inside the tree.",
+      "and then something distracts the monster and he is able to leave the tree and continue on to save his parents or whoever he was trying to save.",
+      "i know all this sounds weird but i do remember the movie and i have been trying to find this movie all over the place.",
+      "thanks.\""
+    ],
+    "answer": "3,5,6",
+    "indices": [
+      3,
+      5,
+      6
+    ],
+    "status": "ok",
+    "query": "thought old star wars asking friend star wars nut couldnt distracts monster leave tree continue save parents whoever save sounds weird over place",
+    "bypass": false
+  },
+  "dev-16": {
+    "sentences": [
+      "\"i was a kid when i saw this on tv in the 70s so my memory of it is sketchy.",
+      "it scared the crap out of me.",
+      "it had something to do with the mystery of the bermuda triangle.",
+      "there are people on a boat where one by one they die after they rescue someone from the ocean.",
+      "i think that rescued person is a evil entity that ends up taking over the body of each dead person like a meat suit to continue killing people.",
+      "there’s a scene where a dead person seems to be levitating in the air, but as the camera pans, you can see that the body is actually speared by a swordfish that is mounted on the wall of the boat.",
+      "some how they are able to call the coast guard and get rescued.",
+      "except the bad person (who made it onto the helicopter) managed to cause the chopper to go down killing everyone.",
+      "you see the dead bodies floating in the water … camera zooms to one of the dead guardsman with his face in the water.",
+      "but then he lifts his head and gives a evil grin showing he’s alive.",
+      "so basically the evil that has been haunting the bermuda triangle continues on in the one entity that moves from one dead body to another.",
+      "\""
+    ],
+    "answer": "3,5,6,8,9,10",
+    "indices": [],
+    "status": "format",
+    "query": "kid 70s sketchy scared crap mystery bermuda triangle people boat die after rescue ocean rescued person evil entity ends taking over body each dead person meat suit continue killing people dead person levitating air camera pans body speared swordfish mounted wall boat call coast guard rescued except bad person onto helicopter managed cause chopper go down killing everyone dead bodies floating water camera zooms dead guardsman face water lifts head gives evil grin showing alive basically evil haunting bermuda triangle continues entity moves dead body",
+    "bypass": false
+  },
+  "dev-17": {
+    "sentences": [
+      "\"colour, possibly made for tv in the 1970s or 80s.",
+      "in english.",
+      "the one scene i remember was when the cult leader, a small, skinny elderly but healthy guy with no hair and dark eyebrows, dressed in white, visits the cult chapter personally, and all the young people there are enthralled.",
+      "there were black and white banners simply with his picture on all round the room.",
+      "i think it centred around the family if a young person who had been drawn into the cult trying to get them out, and if i recall was done in an almost documentary 16mm style more akin to canadian output than us.",
+      "it’s not split image or ticket to heaven, which don’t have the same cult leader.\""
+    ],
+    "answer": "3, 5, 6",
+    "indices": [
+      3,
+      5,
+      6
+    ],
+    "status": "ok",
+    "query": "cult leader small skinny elderly healthy guy no hair dark eyebrows dressed white visits cult chapter personally young people enthralled centred family young person drawn cult done documentary 16mm style akin canadian output not split image ticket heaven same cult leader",
+    "bypass": false
+  },
+  "dev-18": {
+    "sentences": [
+      "\"i saw it in the early 90s.",
+      "i remember a scene where a man was hiding in a closet with white doors with air gaps.",
+      "when the man stepped out of the closet, he had his pointing finger made out of metal with a hole.",
+      "this metal finger was a gun.",
+      "another scene from this movie is where some kind of ship is being shrinked (by 1000 times) and entered some pink/orange tunnels (maybe a human body..).\""
+    ],
+    "answer": "2, 5, 3",
+    "indices": [
+      2,
+      3,
+      5
+    ],
+    "status": "ok",
+    "query": "man hiding closet white doors air gaps man stepped closet pointing finger metal hole kind ship shrinked times entered pink orange tunnels human body",
+    "bypass": false
+  },
+  "dev-19": {
+    "sentences": [
+      "here’s the things that i remember: as kids me and my cousin found a random horror video and we became obsessed and watched it several times.",
+      "the teens in the movie decide to host a horror movie fest in a theater.",
+      "the number one thing i remember about this movie is there was smell-o-vidion while they were watching the movies and i believe it may have been 3d as well.",
+      "the teens i believe we’re in costumes and the majority died in the end."
+    ],
+    "answer": "1,3,4",
+    "indices": [
+      1,
+      3,
+      4
+    ],
+    "status": "ok",
+    "query": "kids cousin random horror video became obsessed several times number smell vidion while 3d teens costumes majority died end",
+    "bypass": false
+  },
+  "dev-20": {
+    "sentences": [
+      "\"as the title states, this mid-80 to mid-90s movie has a reminiscence of both of those movies.",
+      "from what i can remember, two teens are home and something happens (magical device).",
+      "i’m not sure if they find a secret door or if a jungle/forest starts growing in their house (this jungle/forest part happens for sure as they walk through it for a scene later in the movie).",
+      "they come across/save a native girl at one point.",
+      "i’m not sure if she is white or  more tanned skin to be associate with the natives and she is quite attractive from what i can remember.",
+      "i don’t think she speaks much english, broken english, or say anything at all.",
+      "i think initially she didn’t like the guys, but as the movie goes along her and the one teen start to share an attraction.",
+      "they also come across a baby dinosaur type creature, i’m not sure if he has an egg with him or something.",
+      "they are trying to protect the girl and/or the dinosaur creature from the natives in this world.",
+      "i’m not sure if they are trying to rescue the girl first or if they met up then the girl got taken away by the natives then they rescue her.",
+      "the end of the movie they escape.",
+      "the one teen and the native stay together, but i’m not sure if they return back to the normal life or stay in the place they escaped from.",
+      "i’m not sure if the baby dinosaur creature stays or returns either.",
+      "their house turns back to normal afterwards.",
+      "this movie was a more mainstream movie, i think i saw it on tv a handful of times during that era.",
+      "i’m thinking that it didn’t become real popular, but it should definitely be considered a cult classic.",
+      "i’ll keep looking to try and pin point it down, but thanks for helping also.",
+      "i don’t think these are the actors (above), as i scanned through their movies (i could have missed it though, i will double check).",
+      "these two actors kind of remind me of the lead actor, i think his friend was just ever so slightly nerdy looking.\""
+    ],
+    "answer": "1,3,4,6,7,8,",
+    "indices": [],
+    "status": "format",
+    "query": "states 90s reminiscence both two teens home happens magical device not secret door jungle forest starts growing house jungle forest happens walk later come across save native girl point not white tanned skin associate natives attractive speaks broken initially along teen start share attraction come across baby dinosaur type creature not egg protect girl dinosaur creature natives world not rescue girl first met girl taken away natives rescue end escape teen native stay together not return normal life stay place escaped not baby dinosaur creature stays returns house turns normal afterwards mainstream handful times during era thinking become real popular considered cult classic keep try pin point down helping actors above scanned missed though double check two actors kind remind lead friend ever slightly nerdy",
+    "bypass": false
+  }
+}

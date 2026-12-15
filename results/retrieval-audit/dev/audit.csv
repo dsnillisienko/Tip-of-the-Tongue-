@@ -1,0 +1,21 @@
+qid,target,title,words,remaining,doc_length,tokens,clipped
+dev-01,1328186,Female Trouble,198,67,887,227,0
+dev-02,26067636,Jungle Boy,163,50,1022,190,0
+dev-03,28779779,Grandmother's House,89,33,64,104,0
+dev-04,28286160,Vinyan,248,66,146,288,34
+dev-05,737840,An American Werewolf in Paris,189,57,545,221,0
+dev-06,20697583,A Monkey's Tale,160,41,578,187,0
+dev-07,19417127,The Lazarus Child,204,66,108,234,0
+dev-08,2184195,Return to the 36th Chamber,43,15,576,50,0
+dev-09,11467488,Feast of Love,81,31,574,93,0
+dev-10,2932845,Necronomicon,140,43,232,152,0
+dev-11,1940119,Vive L'Amour,78,28,338,89,0
+dev-12,5696825,The Dark Half,91,36,79,106,0
+dev-13,171939,Small Soldiers,65,23,842,82,0
+dev-14,8916783,Murder in the Hamptons,111,35,345,129,0
+dev-15,804933,Caravan of Courage: An Ewok Adventure,170,46,212,188,0
+dev-16,19767434,Satan's Triangle,223,85,265,251,0
+dev-17,19729385,Blinded by the Light,125,50,34,147,0
+dev-18,685832,Innerspace,78,28,468,94,0
+dev-19,12839891,Popcorn,88,25,99,98,0
+dev-20,5144617,House II: The Second Story,392,125,507,482,228

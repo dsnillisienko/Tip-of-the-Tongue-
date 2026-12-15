@@ -1,0 +1,15 @@
+{
+  "n": 30,
+  "systems": [
+    "B1",
+    "dense",
+    "base-z",
+    "triple-z",
+    "triple-z-max3-rrf"
+  ],
+  "engine": "MPS corpus, CPU queries",
+  "restored_splade_blocks": 42,
+  "dense_reencoded": 125428,
+  "top100_mismatches": 0,
+  "metrics_and_tests_match": true
+}

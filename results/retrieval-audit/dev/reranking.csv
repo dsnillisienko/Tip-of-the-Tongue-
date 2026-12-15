@@ -1,0 +1,5 @@
+qid,Hybrid-RRF,CE@20,CE-clean,CE@20+prior,CE-clean+prior
+dev-01,6,16,16,11,12
+dev-09,6,14,13,11,10
+dev-16,3,18,14,7,9
+dev-19,1,2,1,1,1
