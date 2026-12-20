@@ -12,7 +12,7 @@
 
 Для проверки я взял 30 реальных вопросов зрителей с известными ответами. При поиске по словам нужный фильм попал в первую десятку **в 2 случаях из 30**. Гибридный поиск с нейросетями дал **8 попаданий из 30**.
 
-[Отчёт](report/Tip-of-the-Tongue.pdf) · [Слайды](report/Slides.pdf) · [Слайды с заметками](report/Slides.pptx) · [Ноутбук с экспериментами](notebooks/03_experiments.ipynb) · [Условия проекта](https://levshaazz.github.io/deep-learning-for-search-summer-2026/en/assignments/project-search/)
+[Отчёт](report/Tip-of-the-Tongue.pdf) · [Слайды](report/Slides.pdf) · [Ноутбук с экспериментами](notebooks/03_experiments.ipynb)
 
 ## Два примера из тестовой выборки
 
